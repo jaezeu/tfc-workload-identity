@@ -22,7 +22,7 @@ data "aws_iam_policy_document" "tfc_oidc_assume_role_policy" {
     condition {
       test     = "StringLike"
       variable = "app.terraform.io:sub"
-      values   = ["organization:hcp-poc-jazeel:project:*:workspace:*:run_phase:*"]
+      values   = ["organization:jaz-hashi:project:*:workspace:*:run_phase:*"]
     }
   }
 }
